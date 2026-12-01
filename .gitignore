@@ -1,0 +1,66 @@
+# ============ C / C++ / Linux 内核模块 编译产物 ============
+build/
+build-*/
+*.o
+*.ko
+*.obj
+*.exe
+*.dll
+*.a
+*.so
+*.dylib
+*.mod
+*.mod.c
+*.mod.o
+.mod.cmd
+*.o.cmd
+*.ko.cmd
+.tmp_versions/
+modules.order
+Module.symvers
+
+# ============ Qt 工程文件 ============
+*.pro.user
+*.pro.user.*
+.qmake.stash
+.qtc_clangd/
+.qmake.cache
+moc_*.cpp
+moc_*.h
+moc_*.o
+ui_*.h
+qrc_*.cpp
+*.autosave
+
+# ============ 编译数据库 ============
+compile_commands.json
+
+# ============ Python ============
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# ============ 本地数据 / 运行产物 / 备份 ============
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+*.log
+*.npy
+*.npz
+rag_index/
+
+# ============ IDE / 编辑器 ============
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ============ 操作系统 ============
+.DS_Store
+Thumbs.db
+desktop.ini
